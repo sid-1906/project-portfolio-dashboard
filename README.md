@@ -44,22 +44,3 @@ SUPABASE_SERVICE_ROLE_KEY = "YOUR-SUPABASE-SERVICE-ROLE-KEY"
 
 7. Deploy and test the public URL in a private/incognito browser. Confirm that viewers can see the dashboard but cannot see or use the admin upload panel.
 8. Sign in as administrator and upload a copy of the source workbook. Confirm the dashboard updates and that the update remains after app restart.
-
-## Testing checklist
-- [ ] Workbook has exactly the required UID1–UID9 project sheets.
-- [ ] Missing UID worksheet or unreadable budget totals are shown as validation errors/warnings.
-- [ ] Each UID's budget, cumulative expenditure, expense heads, and activity counts come from that UID only.
-- [ ] Portfolio budget equals the sum of sanctioned budgets.
-- [ ] Portfolio utilization equals total cumulative expenditure divided by total sanctioned budget.
-- [ ] Overspending appears as a warning, not silently corrected.
-- [ ] Period controls update the selected-period label and never imply cumulative totals are date-filtered.
-- [ ] Workbook upload with missing sheets is rejected without replacing the previous workbook.
-- [ ] Valid workbook upload updates KPIs, charts, tables, and project comparisons.
-- [ ] Latest workbook remains available after restart with Supabase configured.
-- [ ] Public users cannot upload a workbook; incorrect admin password grants no admin controls.
-- [ ] Test the layout on desktop and mobile widths.
-
-## Known limits
-- The supplied workbook does not support historical period expenditure or activity calculations without dated records.
-- Admin authentication uses one shared password; use individual identities and role-based permissions before a broad institutional rollout.
-- This package is prepared for deployment but has not been deployed to a live hosting account from this environment.
